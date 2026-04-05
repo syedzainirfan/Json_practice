@@ -1,0 +1,27 @@
+{
+  "app": {
+    "name": "Facebook",
+    "version": 3.17,
+    "supported_platforms": ["mac", "windows", "android"]
+  },
+  "users": [
+    {
+      "user_id": "Zain",
+      "age": 19,
+      "password": "12345@",
+      "phone_number": "123456789"
+    },
+    {
+      "user_id": "Fahad",
+      "age": 20,
+      "password": "12345@",
+      "phone_number": "654323456"
+    },
+    {
+      "user_id": "Rafay",
+      "age": 17,
+      "password": "asdfg@",
+      "phone_number": "987654322"
+    }
+  ]
+}
