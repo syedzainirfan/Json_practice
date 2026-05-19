@@ -3,12 +3,12 @@
 - Practice # 01
 -------------
 child1={
-    "name":"zain",
-    "age":18
+    "name": "zain",
+    "age": 18
 }
 child2={
-    "name":"umer",
-    "Age":23
+    "name": "umer",
+    "Age": 23
 }
 myfamily={
     "child1":child1,
@@ -24,15 +24,16 @@ print(myfamily)
 '''
 
 family={
-    "child1":{
-        "name":"zain",
-        "Age":18
+    "child1": {
+        "name": "zain",
+        "Age": 18
 },
-    "child2":{
-        "name":"rafay",
-        "Age":17
+    "child2": {
+        "name": "rafay",
+        "Age": 17
 }
 }
+
 for x,y in family.items():
     print(x)
 
