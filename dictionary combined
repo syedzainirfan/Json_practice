@@ -1,4 +1,7 @@
 '''
+-------------
+- Practice # 01
+-------------
 child1={
     "name":"zain",
     "age":18
@@ -11,8 +14,15 @@ myfamily={
     "child1":child1,
     "child2":child2
 }
+
 print(myfamily)
+
+
+----------------
+- Practice # 02
+----------------
 '''
+
 family={
     "child1":{
         "name":"zain",
@@ -28,19 +38,3 @@ for x,y in family.items():
 
     for z in y:
         print(z,y[z])
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
